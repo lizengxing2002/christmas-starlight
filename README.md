@@ -1,9 +1,7 @@
-# 星夜圣诞
+# 水晶星夜 · Merry Christmas
 
-手机和电脑浏览器均可访问的圣诞动画贺卡。
+打开 [圣诞贺卡](https://lizengxing2002.github.io/christmas-starlight/?v=crystal)，点击「点亮这一夜」，观看 36 秒的水晶圣诞树灯光秀。
 
-点击「点亮这一夜」观看 36 秒灯光秀，支持暂停、重播、触摸烟花与暴雪模式。当前为无声版。
+轻触画面可放烟花，右上角的雪花按钮可以切换暴雪模式。播放时可以暂停和继续，结束后可以重播。
 
-所有图片和动画均内嵌在 index.html 中，无需构建或外部资源。下载后可用支持 JavaScript 的浏览器打开。
-
-移动端建议使用新版 Safari 或 Chrome。部分聊天软件及系统文件预览器会限制 JavaScript。
+图片、Three.js 和动画均内嵌在 index.html。支持 WebGL 2 的浏览器会实时渲染水晶树，其他浏览器使用预渲染树和动态粒子。建议使用新版 Safari 或 Chrome 打开，部分文件预览器会限制 JavaScript。
