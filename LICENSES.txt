@@ -230,3 +230,9 @@ Apache License 2.0
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+
+Landscape photography used in the composited scenes
+Unsplash License — https://unsplash.com/license
+Snow peaks and night sky — https://images.unsplash.com/photo-1519681393784-d120267933ba
+Winter woodland and shoreline — https://images.unsplash.com/photo-1491002052546-bf38f186af56
